@@ -1,5 +1,11 @@
 require('dotenv').config();
-
+const express = require('express');
+const app = express();
+const PORT = process.env.PORT || 10000;
+app.get('/', (req, res) => res.send('DEATHLINE Bot çalışıyor!'));
+app.listen(PORT, '0.0.0.0', () => {
+  console.log(`Web sunucusu ${PORT} portunda başladı.`);
+});
 const {
   ActionRowBuilder,
   ActivityType,
